@@ -42,6 +42,6 @@ If you use FD-AID in your research, please cite the corresponding paper (link wi
 
 This project is open-sourced under the [MIT License](LICENSE). The software is provided for research and forensic decision-support purposes only and does not replace expert pathological judgment.
 
-## Support
+## Support 
 
 Please report issues via [GitHub Issues](https://github.com/cxlcoc/FD-AID/issues).
